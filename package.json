@@ -84,7 +84,7 @@
     "skills": "^1.5.23",
     "tsdown": "^0.22.13",
     "tsx": "^4.21.0",
-    "typescript": "^7.0.2",
+    "typescript": "~7.0.2",
     "vite": "^8.0.0",
     "vitest": "^4.1.0",
     "webpack": "^5.105.4"
@@ -131,6 +131,7 @@
   "pnpm": {
     "overrides": {
       "esbuild": "^0.28.1",
+      "tinypool": "^2.1.2",
       "vite": "^8.0.0"
     }
   }
